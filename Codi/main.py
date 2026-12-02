@@ -1,12 +1,12 @@
-"""Execució (des de la carpeta P2/):  python codi/main.py
-Opcions:  --pes_usuari 0.5   --sortida resultats/resultats.csv"""
+"""Execució (des de la carpeta P2/):  python Codi/main.py
+Opcions:  --k 30  --shrink 10  --sortida Resultats/resultats.csv"""
 import argparse
 from pathlib import Path
 
 import numpy as np
 
 from carrega import carrega_matriu, carrega_parelles, escriu_resultats
-from models import MitjanesUsuariRestaurant
+from model import Predictor
 from avaluacio import mae
 
 ARREL = Path(__file__).resolve().parent.parent  # carpeta P2/
@@ -18,7 +18,8 @@ def main():
     ap.add_argument("--template", default=ARREL / "ConjuntDades_P2" / "template.csv")
     ap.add_argument("--target", default=ARREL / "ConjuntDades_P2" / "target_recommendations.csv")
     ap.add_argument("--sortida", default=ARREL / "Resultats" / "resultats.csv")
-    ap.add_argument("--pes_usuari", type=float, default=0.5)
+    ap.add_argument("--k", type=int, default=None)
+    ap.add_argument("--shrink", type=float, default=0.0)
     args = ap.parse_args()
 
     D, idx_u, idx_r = carrega_matriu(args.dades)
@@ -26,11 +27,10 @@ def main():
 
     usuaris, restaurants, _ = carrega_parelles(args.template, idx_u, idx_r)
 
-    # Comprovació: les cel·les a predir han de ser desconegudes (99 -> NaN) a D
     frac_nan = np.mean(np.isnan(D[usuaris, restaurants]))
     print(f"Cel·les a predir que són NaN a D: {frac_nan:.3f} (hauria de ser 1.000)")
 
-    model = MitjanesUsuariRestaurant(pes_usuari=args.pes_usuari).fit(D)
+    model = Predictor(k=args.k, shrink=args.shrink).fit(D)
     prediccions = model.predict(usuaris, restaurants)
 
     target = Path(args.target)
