@@ -5,7 +5,8 @@ Models:
   knn      -> k-NN item-item amb Pearson ajustat (punt 3, V2) opcions: --k --shrink
   kmeans   -> clustering d'usuaris amb k-means (punt 4)      opcions: --clusters --beta --execucions
   svd      -> factorització de matrius Funk-SVD (punt 5)      opcions: --factors --lam --epoques --perdua
-Sortida per defecte: Resultats/resultats_<model>.csv"""
+Sortida per defecte: Resultats/resultats_<model>.csv
+El resultat final (híbrid de 10 models, MAE 2.989) es genera amb:  python Codi/final.py"""
 import argparse
 import time
 from pathlib import Path

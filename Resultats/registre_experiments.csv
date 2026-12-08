@@ -1,0 +1,73 @@
+data;nom;descripcio;mae_validacio;mae_test;segons
+2026-12-08 17:24;global;Punt 1: mitjana global;4.4401;4.430;0
+2026-12-08 17:24;mitjanes_w0.5;Punt 2: 0.5*usuari + 0.5*restaurant (V1);3.8135;3.813;0
+2026-12-08 17:24;mitjanes_w1.0;Punt 2: només mitjana de l'usuari;3.7407;3.750;0
+2026-12-08 17:24;knn_tots;Punt 3: k-NN item-item, tots els veïns, sense shrink (V2);3.2887;3.290;1
+2026-12-08 17:25;kmeans_K80_x16;Punt 4: k-means K=80, 16 execucions (V3);3.1682;3.164;105
+2026-12-08 17:27;svd_f40_l1;Punt 5: Funk-SVD f=40 lam=0.1 L1 (V3);3.1024;3.096;71
+2026-12-08 17:27;knn_k10_s0;k-NN item-item k=10 shrink=0;3.2827;;0
+2026-12-08 17:27;knn_k10_s50;k-NN item-item k=10 shrink=50;3.2824;;0
+2026-12-08 17:27;knn_k10_s200;k-NN item-item k=10 shrink=200;3.2827;;0
+2026-12-08 17:27;knn_k20_s0;k-NN item-item k=20 shrink=0;3.2556;;0
+2026-12-08 17:27;knn_k20_s50;k-NN item-item k=20 shrink=50;3.2557;;0
+2026-12-08 17:27;knn_k20_s200;k-NN item-item k=20 shrink=200;3.2557;;0
+2026-12-08 17:27;knn_k30_s0;k-NN item-item k=30 shrink=0;3.2571;;0
+2026-12-08 17:27;knn_k30_s50;k-NN item-item k=30 shrink=50;3.2572;;0
+2026-12-08 17:27;knn_k30_s200;k-NN item-item k=30 shrink=200;3.2575;;0
+2026-12-08 17:27;knn_k50_s0;k-NN item-item k=50 shrink=0;3.2725;;0
+2026-12-08 17:27;knn_k50_s50;k-NN item-item k=50 shrink=50;3.2724;;0
+2026-12-08 17:27;knn_k50_s200;k-NN item-item k=50 shrink=200;3.2724;;0
+2026-12-08 17:28;svd_f40_decai;Funk-SVD + decaïment cosinus del pas;3.1185;;34
+2026-12-08 17:28;svd_f40_norm;Funk-SVD + normalització per usuari (pèrdua ponderada);3.6144;;33
+2026-12-08 17:29;svd_f40_norm_sp;Funk-SVD + normalització per usuari (pèrdua sense ponderar);3.0753;;31
+2026-12-08 17:29;svd_f40_norm_decai;Funk-SVD + normalització + decaïment;3.5674;;32
+2026-12-08 17:30;svd_norm_f40_lam0.05;Funk-SVD normalitzat f=40 lam=0.05;3.2349;;32
+2026-12-08 17:31;svd_norm_f40_lam0.15;Funk-SVD normalitzat f=40 lam=0.15;3.1852;;31
+2026-12-08 17:31;svd_norm_f40_lam0.2;Funk-SVD normalitzat f=40 lam=0.2;3.3200;;32
+2026-12-08 17:31;svd_norm_f20_lam0.1;Funk-SVD normalitzat f=20 lam=0.1;3.0886;;22
+2026-12-08 17:32;svd_norm_f80_lam0.1;Funk-SVD normalitzat f=80 lam=0.1;3.0671;;46
+2026-12-08 17:33;svd_norm_f80_lam0.15;Funk-SVD normalitzat f=80 lam=0.15;3.1851;;47
+2026-12-08 17:34;svd_norm_f40_decai;Funk-SVD normalitzat f=40 lam=0.1 + decaïment;3.0737;;33
+2026-12-08 17:34;svd_norm_f80_lam0.08;Funk-SVD normalitzat f=80 lam=0.08;3.0795;;49
+2026-12-08 17:35;svd_norm_f80_lam0.09;Funk-SVD normalitzat f=80 lam=0.09;3.0688;;47
+2026-12-08 17:36;svd_norm_f80_lam0.11;Funk-SVD normalitzat f=80 lam=0.11;3.0745;;49
+2026-12-08 17:37;svd_norm_f80_lam0.12;Funk-SVD normalitzat f=80 lam=0.12;3.0966;;49
+2026-12-08 17:38;svd_norm_f120_lam0.08;Funk-SVD normalitzat f=120 lam=0.08;3.0814;;64
+2026-12-08 17:39;svd_norm_f120_lam0.09;Funk-SVD normalitzat f=120 lam=0.09;3.0719;;69
+2026-12-08 17:40;svd_norm_f120_lam0.11;Funk-SVD normalitzat f=120 lam=0.11;3.0748;;65
+2026-12-08 17:41;svd_norm_f120_lam0.12;Funk-SVD normalitzat f=120 lam=0.12;3.0966;;65
+2026-12-08 17:42;svd_norm_f120_lam0.1;Funk-SVD normalitzat f=120 lam=0.1;3.0684;;65
+2026-12-08 17:43;knn_k20_p2;k-NN item-item k=20 potència=2;3.2430;;1
+2026-12-08 17:43;knn_k30_p2;k-NN item-item k=30 potència=2;3.2398;;0
+2026-12-08 17:43;knn_k50_p2;k-NN item-item k=50 potència=2;3.2451;;0
+2026-12-08 17:43;knn_k30_p3;k-NN item-item k=30 potència=3;3.2335;;0
+2026-12-08 17:43;knn_k50_p3;k-NN item-item k=50 potència=3;3.2330;;0
+2026-12-08 17:43;kmeans_K80_x8_mitj;k-means K=80, 8 exec. (referència);3.1761;;26
+2026-12-08 17:44;kmeans_K80_x8_norm;k-means K=80, 8 exec., normalitzat;3.1563;;24
+2026-12-08 17:44;kmeans_K80_x8_med;k-means K=80, 8 exec., mediana;3.1441;;29
+2026-12-08 17:44;kmeans_K80_x8_norm_med;k-means K=80, 8 exec., normalitzat + mediana;3.1159;;26
+2026-12-08 17:45;knn_med_k30_p1;k-NN item-item mediana ponderada k=30 potència=1;3.2635;;1
+2026-12-08 17:45;knn_med_k30_p3;k-NN item-item mediana ponderada k=30 potència=3;3.2595;;0
+2026-12-08 17:45;knn_med_k50_p3;k-NN item-item mediana ponderada k=50 potència=3;3.2489;;0
+2026-12-08 17:45;knn_med_k99_p3;k-NN item-item mediana ponderada k=99 potència=3;3.2457;;0
+2026-12-08 17:45;knn_med_k50_p4;k-NN item-item mediana ponderada k=50 potència=4;3.2922;;1
+2026-12-08 17:45;kmeans_K40_x8_norm_med;k-means K=40, 8 exec., normalitzat + mediana;3.1293;;16
+2026-12-08 17:46;kmeans_K150_x8_norm_med;k-means K=150, 8 exec., normalitzat + mediana;3.1046;;51
+2026-12-08 17:48;kmeans_K250_x8_norm_med;k-means K=250, 8 exec., normalitzat + mediana;3.0992;;100
+2026-12-08 17:51;kmeans_K400_x8_norm_med;k-means K=400, 8 exec., normalitzat + mediana;3.1040;;177
+2026-12-08 17:54;svd_norm_f40_lam0.3;Funk-SVD normalitzat f=40 lam=0.3 (molt regularitzat);3.3980;;32
+2026-12-08 17:55;svd_norm_f20_lam0.2;Funk-SVD normalitzat f=20 lam=0.2;3.3199;;22
+2026-12-08 17:55;svd_norm_l2_f40_lam0.2;Funk-SVD normalitzat amb pèrdua L2, f=40 lam=0.2;3.4120;;26
+2026-12-08 17:55;svd_l2_f20_lam0.2;Funk-SVD clàssic (L2) f=20 lam=0.2;3.2005;;19
+2026-12-08 17:56;svd_norm_f80_lam0.1_ll1;Funk-SVD normalitzat f=80 lam=0.1, llavor 1;3.0669;;45
+2026-12-08 17:58;kmeans_K250_x8_norm_mitj;k-means K=250, 8 exec., normalitzat + mitjana;3.1425;;99
+2026-12-08 18:11;hibrid_final_10_models;Punt 6: híbrid lineal (regressió L1) dels 10 models de final.py;2.9887;2.989;0
+2026-12-08 18:11;hibrid_svd_sol_escalat;Híbrid amb 1 model (svd_norm_f120_lam0.09 amb pes i terme independent): només reescalar ja millora [MAE = validació creuada];3.0518;;0
+2026-12-08 18:11;hibrid_fw_2;Selecció pas a pas: + svd_norm_l2_f40_lam0.2 [MAE = validació creuada];3.0160;;0
+2026-12-08 18:11;hibrid_fw_3;Selecció pas a pas: + kmeans_K250_x8_norm_med [MAE = validació creuada];2.9981;;0
+2026-12-08 18:11;hibrid_fw_4;Selecció pas a pas: + kmeans_K400_x8_norm_med [MAE = validació creuada];2.9964;;0
+2026-12-08 18:11;hibrid_fw_6;Selecció pas a pas: + svd_f40_norm, knn_k50_s0 [MAE = validació creuada];2.9939;;0
+2026-12-08 18:11;hibrid_fw_8;Selecció pas a pas: + knn_med_k99_p3, svd_l2_f20_lam0.2 [MAE = validació creuada];2.9903;;0
+2026-12-08 18:11;hibrid_tots_9_inicials;Híbrid amb 9 models triats a mà (abans d'afegir models de diversitat) [MAE = validació creuada];3.0069;;0
+2026-12-08 18:11;hibrid_trams_n3;Pesos diferents per terços de nombre de valoracions de l'usuari (descartat: només -0.003) [MAE = validació creuada];2.9854;;0
+2026-12-08 18:11;hibrid_trams_sd2;Pesos diferents per meitats de desviació típica de l'usuari (descartat: no millora) [MAE = validació creuada];2.9895;;0
